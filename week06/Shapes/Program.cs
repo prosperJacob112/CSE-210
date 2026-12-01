@@ -1,9 +1,24 @@
 using System;
 
-class Program
+namespace Shapes;
+
+public class Program
 {
-    static void Main(string[] args)
+    public static void Main()
     {
-        Console.WriteLine("Hello World! This is the Shapes Project.");
+        List<Shape> shapes = new List<Shape>
+        {
+            new Square("Blue", 5),
+            new Rectangle("Red", 4, 6),
+            new Circle("Green", 3),
+            new Square("Yellow", 2.5),
+            new Rectangle("Purple", 2.5, 8)
+        };
+
+        foreach (Shape shape in shapes)
+        {
+            Console.WriteLine(
+                $"Color: {shape.GetColor()} | Area: {shape.GetArea():F2}");
+        }
     }
 }

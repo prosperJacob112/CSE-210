@@ -1,3 +1,6 @@
+// My personal creativity was that I added a Negative Goal type for tracking bad habits.
+// Recording one deducts points from the user's score.
+
 using System;
 
 public class Program

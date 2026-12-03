@@ -1,0 +1,2 @@
+0
+SimpleGoal|finish CSE210 with a grade A|finish CSE210 wit a GRade A|100|False
